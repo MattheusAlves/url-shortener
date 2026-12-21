@@ -1,3 +1,8 @@
 {
-    "explorer.compactFolders": false
+    "explorer.compactFolders": false,
+    "[go]": {
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "never"
+        }
+    }
 }
